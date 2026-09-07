@@ -1,4 +1,4 @@
-# ❤️ Smart-Health-Monitoring-System —  Dashboard
+# ❤️ Smart Health Monitoring System —  Dashboard
 
 Real-time dashboard for your ESP8266 heartbeat monitoring project.
 
