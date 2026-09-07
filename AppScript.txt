@@ -1,0 +1,22 @@
+function doGet(e) {
+  Logger.log(JSON.stringify(e));
+
+  var result = 'Ok';
+  var sheet_id = '1qacWoH0qsCabvqjUTJmCAOSdZ_r8RUjm1PO5GRW8mQU';  // Your sheet ID
+  var ss = SpreadsheetApp.openById(sheet_id);
+  var sheet = ss.getSheetByName("HeartBeat"); // This MUST match tab name exactly
+
+  if (!sheet) {
+    return ContentService.createTextOutput("Sheet not found: HeartBeat");
+  }
+
+  var newRow = sheet.getLastRow() + 1;
+  var rowData = [];
+
+  rowData[0] = new Date();
+  rowData[1] = e.parameter.heartbeat || "No Data";
+
+  sheet.getRange(newRow, 1, 1, rowData.length).setValues([rowData]);
+
+  return ContentService.createTextOutput("Heartbeat logged");
+}
