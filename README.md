@@ -1,4 +1,4 @@
-# ❤️ Heartbeat IoT Monitor — Streamlit Dashboard
+# ❤️ Smart-Health-Monitoring-System —  Dashboard
 
 Real-time dashboard for your ESP8266 heartbeat monitoring project.
 
